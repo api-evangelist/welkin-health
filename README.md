@@ -1,4 +1,4 @@
-# Welkin Health
+# Welkin Health
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,156 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Welkin Health is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Welkin Health is a configurable care management platform for healthcare organizations that coordinate complex, ongoing care. It gives care teams a unified workspace to manage patients, communicate securely across channels, run telehealth and remote patient monitoring programs, track clinical outcomes and automate repetitive workflows with codeless care program design. The platform is API-first, with a developer guide and REST APIs documented on its GitBook knowledge base and a public Postman collection for building integrations.
+
+**Areas:** Company · Healthcare · Care Management · Telehealth · Remote Patient Monitoring · Patient Engagement · Digital Health
+
+## Welkin Health on APIs.io
+
+Everything profiled for Welkin Health is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/welkin-health/](https://apis.io/providers/welkin-health/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Welkin Health API](https://apis.io/apis/welkin-health/welkin-health-api/) — The Welkin Health REST API covers integrations with the Welkin care management platform, from authentication and patient management to assessments,…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Welkin Health Webhooks](https://apis.io/asyncapis/welkin-health/welkin-health-webhooks/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetTenantnameInstancenameFilesFileidResponse](https://apis.io/schemas/welkin-health/welkin-health-get-tenantname-instancename-files-fileid-response/)
+- [GetTenantnameInstancenameInvoiceInvoicesInvoiceidResponse](https://apis.io/schemas/welkin-health/welkin-health-get-tenantname-instancename-invoice-invoices-invoiceid-response/)
+- [GetTenantnameInstancenameUnrecognizedPatientsEmailsUuidRespo](https://apis.io/schemas/welkin-health/welkin-health-get-tenantname-instancename-unrecognized-patients-emails-uuid-respo/)
+- [GetTenantnameInstancenameUnrecognizedPatientsSmsResponse](https://apis.io/schemas/welkin-health/welkin-health-get-tenantname-instancename-unrecognized-patients-sms-response/)
+- [GetTenantnameInstancenameUnrecognizedPatientsSmsUuidAttachme](https://apis.io/schemas/welkin-health/welkin-health-get-tenantname-instancename-unrecognized-patients-sms-uuid-attachme/)
+- [GetTenantnameInstancenameUnrecognizedPatientsSmsUuidResponse](https://apis.io/schemas/welkin-health/welkin-health-get-tenantname-instancename-unrecognized-patients-sms-uuid-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Welkin Health Context](https://apis.io/jsonld/welkin-health/welkin-health-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Welkin Health Openapi Generated Overlay](https://apis.io/overlays/welkin-health/welkin-health-openapi-generated-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Welkin Health API Rules](https://apis.io/rules/welkin-health/welkin-health-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Welkin Health Authentication](https://apis.io/security/welkin-health/welkin-health-authentication/)
+- [Welkin Health Domain Security](https://apis.io/security/welkin-health/welkin-health-domain-security/)
+- [Welkin Health Trust Center](https://apis.io/security/welkin-health/welkin-health-trust-center/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Welkin Health Scopes](https://apis.io/scopes/welkin-health/welkin-health-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Welkin Health Plans Pricing](https://apis.io/plans/welkin-health/welkin-health-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Welkin Health Rate Limits](https://apis.io/rate-limits/welkin-health/welkin-health-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://welkinhealth.com/)
+- [Documentation](https://docs.welkinhealth.com/)
+- [Getting started](https://docs.welkinhealth.com/getting-started/getting-started)
+- [API reference](https://docs.welkinhealth.com/api-reference)
+- [Pricing](https://welkinhealth.com/pricing/)
+- [Support](https://docs.welkinhealth.com/support)
+- [Changelog](https://docs.welkinhealth.com/release-notes)
+- [Blog](https://welkinhealth.com/blog/)
+- [Compliance](https://security.welkinhealth.com/)
+- [Terms of service](https://welkinhealth.com/terms/)
+- [Privacy policy](https://welkinhealth.com/privacy/)
+- [GitHub](https://github.com/welkinhealth)
+
+## API Evangelist rating
+
+**Kin Score 68.4** — exemplar · rubric 0.30.0 · scored 2026-12-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 65.6 |
+| Contract governance | 79.1 |
+| Operational transparency | 50.5 |
+| Developer ergonomics | 75.5 |
+| Access clarity | 53.6 |
+
+**Agent readiness 33.1** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | negotiable (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 32.0** — Health
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/welkin-health/](https://apis.io/providers/welkin-health/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Welkin Health: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/welkin-health/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
